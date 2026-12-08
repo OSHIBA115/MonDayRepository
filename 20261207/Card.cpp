@@ -1,7 +1,7 @@
 #include "Card.h"
 #include<iostream>
 
-Card::Card(const std::string& name, int point, bool isAce):name(name),point(point),isAce(false)
+Card::Card(const std::string& name, int point, bool isAce):name(name),point(point),isAce(isAce)
 {
 	std::cout << "Cardクラスのコンストラクタが呼ばれました" << std::endl;
 }
