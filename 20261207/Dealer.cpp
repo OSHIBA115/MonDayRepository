@@ -1,7 +1,7 @@
-#include "Delaer.h"
+#include "Dealer.h"
 #include"Config.h"
 
-bool Delaer::ShouldDrawCard()const
+bool Dealer::ShouldDrawCard()const
 {
 	return GetTotalPoint() <= Config::DEALER_DRAW_LIMIT;
 }

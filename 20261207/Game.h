@@ -1,12 +1,12 @@
 #pragma once
 #include"Deck.h"
-#include"Delaer.h"
+#include"Dealer.h"
 #include"Player.h"
 class Game
 {
 private:
 	Deck deck;
-	Delaer delaer;
+	Dealer dealer;
 	Player player;
 
 	void InitializeGame();

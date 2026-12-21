@@ -1,5 +1,7 @@
 #include "Game.h"
 #include"Config.h"
+#include "Card.h"
+#include "Deck.h"
 
 #include<iostream>
 #include<limits>
@@ -10,11 +12,11 @@ void Game::InitializeGame()
 	for (int i = 0; i < Config::INITTAL_HARD_COUNT; i++)
 	{
 		player.AddCard(deck.DrawCard());
-		delaer.AddCard(deck.DrawCard());
+		dealer.AddCard(deck.DrawCard());
 	}
 
 	player.DisplayCards();
-	delaer.DisplayCards();
+	dealer.DisplayCards();
 }
 
 void Game::PlayerTurn()
@@ -58,6 +60,17 @@ void Game::PlayerTurn()
 		}
 	}
 }
-void DelaerTurn();
-void Juge();
-void StartGame();
+void Game::DelaerTurn()
+{
+
+}
+
+void Game::Juge()
+{
+
+}
+
+void Game::StartGame()
+{
+
+}
